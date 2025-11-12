@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зображення - Моя Вебсторінка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="grid-container">
+
+        <div class="block" id="block-1">
+            <div class="x-element">
+                <h1>HTML елементи</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="lists.html">Списки</a></li>
+                    <li><a href="images.html" class="active">Зображення</a></li>
+                    <li><a href="links.html">Посилання</a></li>
+                    <li><a href="maps.html">Карти</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+
+        <div class="block" id="block-2">
+            <div class="content-wrapper">
+                <h2>Зображення (IMG)</h2>
+                <p>На цій сторінці представлені різні способи використання тегу IMG:</p>
+                
+                <!-- Image with different attributes -->
+                <h3>Зображення з альтернативним текстом:</h3>
+                <img src="images/sample1.svg" alt="Приклад зображення 1" class="responsive-image">
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-3">
+            <div class="content-wrapper">
+                <h3>Зображення з фіксованим розміром:</h3>
+                <img src="images/sample2.svg" alt="Приклад зображення 2" class="fixed-size" style="width: 150px; height: 150px;">
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-4">
+            <div class="main-content">
+                <h1>Демонстрація зображень</h1>
+                <p>Різні типи зображень на веб-сторінці:</p>
+                
+                <!-- Responsive image -->
+                <h3>Адаптивне зображення:</h3>
+                <img src="images/sample1.svg" alt="Адаптивне зображення" class="responsive-image">
+                
+                <!-- Image gallery -->
+                <h3>Галерея зображень:</h3>
+                <div class="image-gallery">
+                    <div class="image-item">
+                        <img src="images/sample1.svg" alt="Зображення 1" class="gallery-image">
+                        <figcaption>Зображення 1</figcaption>
+                    </div>
+                    <div class="image-item">
+                        <img src="images/sample2.svg" alt="Зображення 2" class="gallery-image">
+                        <figcaption>Зображення 2</figcaption>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-5">
+            <div class="content-wrapper">
+                <h3>Зображення з різними стилями:</h3>
+                
+                <!-- Image with tooltip -->
+                <p>Зображення з підказкою:</p>
+                <img src="images/sample1.svg" alt="Зображення з підказкою" class="tooltip-image" title="Це зображення з підказкою">
+                
+                <p>Зображення для карти:</p>
+                <img src="images/map-image.svg" alt="Зображення для карти" class="map-image">
+                
+                <h3>Атрибути тегу IMG:</h3>
+                <ul>
+                    <li><strong>src</strong> - шлях до файлу зображення</li>
+                    <li><strong>alt</strong> - альтернативний текст</li>
+                    <li><strong>width</strong> - ширина зображення</li>
+                    <li><strong>height</strong> - висота зображення</li>
+                    <li><strong>title</strong> - текст підказки</li>
+                    <li><strong>usemap</strong> - посилання на карту зображення</li>
+                </ul>
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-6">
+            <div class="y-element">HTML елементи</div>
+            <div class="footer-content">
+                <p>&copy; 2025 Демонстраційний сайт</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

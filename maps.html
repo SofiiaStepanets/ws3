@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карти - Моя Вебсторінка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="grid-container">
+
+        <div class="block" id="block-1">
+            <div class="x-element">
+                <h1>HTML елементи</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="lists.html">Списки</a></li>
+                    <li><a href="images.html">Зображення</a></li>
+                    <li><a href="links.html">Посилання</a></li>
+                    <li><a href="maps.html" class="active">Карти</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+
+        <div class="block" id="block-2">
+            <div class="content-wrapper">
+                <h2>Карти зображень (MAP)</h2>
+                <p>На цій сторінці представлені інтерактивні карти зображень:</p>
+                
+                <h3>Що таке карта зображення?</h3>
+                <p>Карта зображення дозволяє створювати активні області на зображенні, які ведуть на різні сторінки.</p>
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-3">
+            <div class="content-wrapper">
+                <h3>Елементи карти:</h3>
+                <ul>
+                    <li><strong>MAP</strong> - контейнер для карти</li>
+                    <li><strong>AREA</strong> - активна область</li>
+                    <li><strong>shape</strong> - форма області</li>
+                    <li><strong>coords</strong> - координати області</li>
+                    <li><strong>href</strong> - посилання області</li>
+                </ul>
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-4">
+            <div class="main-content">
+                <h1>Демонстрація карт зображень</h1>
+                <p>Інтерактивна карта зображення з активними областями:</p>
+                
+                <!-- Image Map -->
+                <h3>Карта з прямокутними областями:</h3>
+                <img src="images/map-image.svg" alt="Інтерактивна карта" usemap="#navigationmap" class="map-image">
+                
+                <map name="navigationmap">
+                    <area shape="rect" coords="0,0,100,100" href="index.html" alt="Головна сторінка" title="Перейти на головну">
+                    <area shape="rect" coords="100,0,200,100" href="lists.html" alt="Списки" title="Перейти до списків">
+                    <area shape="rect" coords="200,0,300,100" href="images.html" alt="Зображення" title="Перейти до зображень">
+                    <area shape="rect" coords="0,100,100,200" href="links.html" alt="Посилання" title="Перейти до посилань">
+                    <area shape="rect" coords="100,100,200,200" href="maps.html" alt="Карти" title="Перейти до карт">
+                </map>
+                
+                <p><em>Натисніть на різні області зображення вище для переходу на відповідні сторінки.</em></p>
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-5">
+            <div class="content-wrapper">
+                <h3>Типи форм областей (shape):</h3>
+                <ul>
+                    <li><strong>rect</strong> - прямокутна область</li>
+                    <li><strong>circle</strong> - кругла область</li>
+                    <li><strong>poly</strong> - багатокутна область</li>
+                    <li><strong>default</strong> - вся область</li>
+                </ul>
+                
+                <h3>Приклад карти з круглими областями:</h3>
+                <img src="images/map-image.svg" alt="Карта з кругами" usemap="#circlemap" class="map-image">
+                
+                <map name="circlemap">
+                    <area shape="circle" coords="50,50,30" href="index.html" alt="Головна" title="Головна сторінка">
+                    <area shape="circle" coords="150,50,30" href="lists.html" alt="Списки" title="Списки">
+                    <area shape="circle" coords="250,50,30" href="images.html" alt="Зображення" title="Зображення">
+                </map>
+                
+                <h3>Структура тегу MAP:</h3>
+                <ol>
+                    <li>Створіть зображення з атрибутом usemap</li>
+                    <li>Додайте тег MAP з атрибутом name</li>
+                    <li>Додайте теги AREA для кожної активної області</li>
+                    <li>Вкажіть shape, coords та href для кожної області</li>
+                </ol>
+            </div>
+        </div>
+        
+
+        <div class="block" id="block-6">
+            <div class="y-element">HTML елементи</div>
+            <div class="footer-content">
+                <p>&copy; 2025 Демонстраційний сайт</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
